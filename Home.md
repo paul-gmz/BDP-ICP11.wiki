@@ -3,7 +3,7 @@
 Spark Streaming allows scalable, high-throughput, fault-tolerant stream processing of live data streams. In this ICP, we utilized DStream, which represents continuous stream of data. We worked on spark streaming using log file generator and using TCP socket. In the first problem, we generate log files using file.py dynamically and count the number of words from each file dynamically using streaming.py. In the second problem, we count the number of words that's been ingested from TCP socket on port 9999.
 ### Input
 Part 1
-* file.py : It reads the lorem.txt file and creates 30 file one by one in 5 seconds interval. It saves all the log files in log directory.
+* file.py : It reads the lorem.txt file and creates 30 files one by one in 5 seconds interval. It saves all the log files in log directory.
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/1.PNG) 
 * streaming.py : It creates streaming of text from text files that's been generated from files.py. The spark streaming will execute every 3 seconds and will count the number of words for each file dynamically. 
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/2.PNG)
