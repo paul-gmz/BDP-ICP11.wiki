@@ -34,6 +34,6 @@ Bonus
 * Display the results
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/bonus2.PNG)
 ## Issues/Limitation
-I encountered issues with netcat installation, may be because of my anti-virus program. nc.exe disappeared after installation. As few of the functionalities in this PC is administered by IT, it was quite difficult to solve this problem. However, after I installed nmap, the issue was resolved.  
+I encountered issues with netcat installation, may be because of my anti-virus program. nc.exe disappeared after installation. As few of the functionalities in this PC that I dont have control over for example disabling anti-virus, it was quite difficult to solve this problem. Alternatively, I installed nmap to resolve this issue.  
 ## References
 https://spark.apache.org/docs/latest/streaming-programming-guide.html
