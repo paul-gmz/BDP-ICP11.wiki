@@ -11,6 +11,10 @@ Part 1
 Part 2
 * NetworkedWordCount.py: It counts the number of words that's been ingested from TCP socket on port 9999. At first, I created a DStream that will connect to localhost and port 9999. It splits each lines into words and counts the words in each batch.
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/3.PNG)
+
+Bonus
+* NetworkedCharacterFrequency: It's pretty similar to the previous problem. I created a DStream that will connect to localhost and port 9999. It splits each line into words. It maps length of the words to each words. Eventually, it reduces by key(length of the word in this case) and displays the words with same length separated by comma.
+![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/bonus.PNG) 
 ### Output
 Part 1
 * Generating log files every 5 seconds
@@ -23,6 +27,12 @@ Part 2
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/out3.PNG)
 * Displays the word count that's been ingested by netcat
 ![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/out4.PNG)
+
+Bonus
+* Running netcat on port 9999 and ingesting texts.
+![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/bonus1.PNG)
+* Display the results
+![](https://github.com/paul-gmz/BDP-ICP11/blob/master/Documentation/bonus2.PNG)
 ## Issues/Limitation
 I encountered issues with netcat installation, may be because of my anti-virus program. nc.exe disappeared after installation. As few of the functionalities in this PC is administered by IT, it was quite difficult to solve this problem. However, after I installed nmap, the issue was resolved.  
 ## References
